@@ -25,8 +25,8 @@ export const STACK: StackGroup[] = [
   },
   {
     title: "Design and media",
-    items: ["Figma", "Framer", "Photoshop", "DaVinci Resolve"],
-    used: "Every project now starts as a wireframe in Figma, before any CSS. I edit videos and reels in DaVinci Resolve.",
+    items: ["Figma", "Framer", "Photoshop", "DaVinci Resolve", "CapCut"],
+    used: "Every project now starts as a wireframe in Figma, before any CSS. I edit videos and reels in CapCut and DaVinci Resolve.",
   },
 ];
 

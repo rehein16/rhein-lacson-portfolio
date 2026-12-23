@@ -55,7 +55,7 @@ const SERVICES = [
   },
   {
     title: "Video and reel editing",
-    desc: "I turn raw or long footage into videos people want to finish.",
+    desc: "I turn raw or long footage into videos people want to finish, edited in CapCut and DaVinci Resolve.",
     points: [
       "Short clips cut from longer videos",
       "Reels and other short videos",

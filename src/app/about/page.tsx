@@ -35,6 +35,7 @@ const SKILLS: { title: string; items: [name: string, use: string][] }[] = [
       ["Photoshop", PROOF.photoshop],
       ["Framer", PROOF.framer],
       ["DaVinci Resolve", PROOF.davinci],
+      ["CapCut", PROOF.capcut],
     ],
   },
   {
@@ -306,7 +307,8 @@ export default function AboutPage() {
                     <span className="timeline-pill">SEO</span>{" "}
                     <span className="timeline-pill">Marketing</span>{" "}
                     <span className="timeline-pill">Photoshop</span>{" "}
-                    <span className="timeline-pill">DaVinci</span>
+                    <span className="timeline-pill">DaVinci</span>{" "}
+                    <span className="timeline-pill">CapCut</span>
                   </div>
                 </div>
               </div>

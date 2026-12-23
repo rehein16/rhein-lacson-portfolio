@@ -4,22 +4,22 @@ import type { SyntheticEvent } from "react";
 
 const EDITS = [
   {
-    file: "kyrie-handles",
-    title: "Kyrie Irving handles",
-    note: "Fast highlight cuts",
-    length: "15 sec",
+    file: "curry-all-time-five",
+    title: "Steph Curry's all-time five",
+    note: "Interview, captions and highlights",
+    length: "41 sec",
   },
   {
-    file: "legendary",
-    title: "Legendary moments",
-    note: "Highlights with flash transitions",
-    length: "27 sec",
+    file: "kd-top-five",
+    title: "KD's top five teammates",
+    note: "Podcast clip, captions and highlights",
+    length: "39 sec",
   },
   {
-    file: "splash-bros",
-    title: "The Splash Bros",
-    note: "Interview, game clips and captions",
-    length: "33 sec",
+    file: "jason-williams",
+    title: "Jason Williams highlights",
+    note: "The story of his nickname, then his best plays",
+    length: "28 sec",
   },
   {
     file: "kobe-training",
