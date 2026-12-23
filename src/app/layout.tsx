@@ -19,6 +19,10 @@ const FONTS_URL =
 /* Runs before first paint so the saved theme and sidebar size never flash. */
 const THEME_INIT = `try{document.documentElement.setAttribute('data-theme',localStorage.getItem('theme')||'dark');document.documentElement.setAttribute('data-side',localStorage.getItem('side')||'full')}catch(e){}`;
 
+/* Netlify adds a comment and a line break to <head>. React does not expect them, so it
+   rebuilds the whole page and loses the saved theme. Take them out before React starts. */
+const HEAD_CLEAN = `[].slice.call(document.head.childNodes).forEach(function(n){if((n.nodeType===3&&!n.data.trim())||(n.nodeType===8&&n.data.indexOf('Netlify')>-1))n.remove()});`;
+
 export default function RootLayout({ children }: { children: ReactNode }) {
   return (
     <html lang="en" suppressHydrationWarning>
@@ -30,7 +34,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
           crossOrigin="anonymous"
         />
         <link rel="stylesheet" href={FONTS_URL} />
-        <script dangerouslySetInnerHTML={{ __html: THEME_INIT }} />
+        <script dangerouslySetInnerHTML={{ __html: THEME_INIT + HEAD_CLEAN }} />
       </head>
       <body>
         <GrainBackground />
