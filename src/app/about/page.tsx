@@ -44,6 +44,7 @@ const SKILLS: { title: string; items: [name: string, use: string][] }[] = [
       ["HTML5 and CSS3", PROOF.htmlCss],
       ["JavaScript", PROOF.javascript],
       ["React", PROOF.react],
+      ["AI-assisted development with Claude Code", PROOF.claudeCode],
     ],
   },
   {

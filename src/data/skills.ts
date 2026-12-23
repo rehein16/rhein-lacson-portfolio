@@ -8,6 +8,7 @@ export const PROOF = {
   htmlCss: "Used across all my web projects.",
   javascript: "Used in Velour and Wings 2 Go, including the Wings 2 Go cart.",
   react: "Used to build LoL Rank Tracker and this portfolio, with Next.js.",
+  claudeCode: "My AI coding assistant, used to build this portfolio.",
   node: "Covered in my freeCodeCamp Back End Development certification.",
   mysql: "Used in Velour.",
   git: "Used to version Aid4Odette, Velour and Wings 2 Go.",

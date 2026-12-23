@@ -54,7 +54,7 @@ const HELP = [
   "UI/UX Design (Figma)",
   "Front-End Development",
   "Responsive & Accessible Sites",
-  "Video & Reel Editing",
+  "Video, Reel & Ad Editing",
   "IT Support (Hardware & Software)",
   "SEO & Digital Marketing",
 ];

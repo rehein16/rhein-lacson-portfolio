@@ -27,6 +27,7 @@ const SERVICES = [
       "Business sites, landing pages and online stores",
       "Full-stack apps with a database",
       "Layouts that work on phones, tablets and desktops",
+      "AI-assisted development with Claude Code",
     ],
     proof: "See LoL Rank Tracker, Velour and Wings 2 Go",
     href: "/projects",
@@ -57,6 +58,7 @@ const SERVICES = [
     title: "Video and reel editing",
     desc: "I turn raw or long footage into videos people want to finish, edited in CapCut and DaVinci Resolve.",
     points: [
+      "Ads and promo videos for businesses",
       "Short clips cut from longer videos",
       "Reels and other short videos",
       "Longer edits, such as short films",

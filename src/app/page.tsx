@@ -133,7 +133,8 @@ export default function HomePage() {
                   I'm <strong>Rhein Lacson</strong>, a 4th-year B.S. Information
                   Technology student at <strong>Holy Angel University</strong>.
                   I'm an aspiring front-end developer who loves turning ideas
-                  into real, working websites — from layout to deployment.
+                  into real, working websites — from layout to deployment. I also
+                  use <strong>AI-assisted development</strong> with Claude Code.
                 </p>
                 <p className="about-sub reveal">
                   I recently completed my OJT as an{" "}

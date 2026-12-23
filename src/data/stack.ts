@@ -20,8 +20,13 @@ export const STACK: StackGroup[] = [
   },
   {
     title: "Platforms and tools",
-    items: ["Git/GitHub", "Vercel", "Netlify", "Postman", "WordPress", "Claude Code"],
+    items: ["Git/GitHub", "Vercel", "Netlify", "Postman", "WordPress"],
     used: "GitHub hosts the code for Aid4Odette, Velour and Wings 2 Go. This portfolio runs on Netlify, and the Versace concept on WordPress.",
+  },
+  {
+    title: "AI-assisted development",
+    items: ["Claude Code"],
+    used: "I use Claude Code as my coding assistant, including for this portfolio. I decide what gets built and approve the changes before they go live.",
   },
   {
     title: "Design and media",
