@@ -100,9 +100,9 @@ export default function BlogPage() {
                   <p>
                     Donation platforms live or die by trust. Users need to feel
                     confident that their money is going somewhere real. That
-                    meant clean typography, transparent fund allocation
-                    breakdowns, and a checkout flow that felt secure — not like
-                    a sketchy phishing page. I redesigned the donation form four
+                    meant clean typography, an About section that explains what
+                    the project stands for, and a donation form that felt
+                    secure — not like a sketchy phishing page. I redesigned the donation form four
                     times before it felt right. Each iteration taught me
                     something new about clarity, hierarchy, and friction
                     reduction.
@@ -110,8 +110,9 @@ export default function BlogPage() {
                   <h3>Technical Wins and Losses</h3>
                   <p>
                     I pushed my CSS layout skills further than I ever had — the
-                    hero section uses a combination of CSS Grid and absolute
-                    positioning that took me two full days to nail. I also
+                    hero section uses Bootstrap's two-column layout, with the
+                    message on one side and a large photo on the other, and it
+                    took me two full days to nail. I also
                     learned the hard way that audio autoplay is blocked by
                     default in modern browsers and requires explicit user
                     interaction to trigger. That wasted almost half a day before

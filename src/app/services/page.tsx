@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import EditSamples from "@/components/EditSamples";
 import Footer from "@/components/Footer";
 import ScrollEffects from "@/components/effects/ScrollEffects";
 
@@ -54,14 +55,15 @@ const SERVICES = [
   },
   {
     title: "Video and reel editing",
-    desc: "I turn raw or long footage into videos people want to finish, edited in DaVinci Resolve.",
+    desc: "I turn raw or long footage into videos people want to finish.",
     points: [
       "Short clips cut from longer videos",
       "Reels and other short videos",
-      "Full edits for YouTube and other platforms",
+      "Longer edits, such as short films",
     ],
     proof: "See my design and media tools",
     href: "/stack",
+    samples: true,
   },
   {
     title: "IT support",
@@ -121,6 +123,7 @@ export default function ServicesPage() {
                       <li key={p}>{p}</li>
                     ))}
                   </ul>
+                  {s.samples && <EditSamples />}
                 </article>
               ))}
               <div className="offer-next reveal">
